@@ -1,39 +1,41 @@
-Sistema RPC com Python (RPyC)
+# Sistema RPC com Python (RPyC)
+
 Atividade de sistema RPC em Python com a biblioteca RPyC.
 
-Nome: João Victor Castelo Branco de Sena
+**Nome:** João Victor Castelo Branco de Sena
 
-Instalação
-Para instalar o RPyC, execute o comando abaixo:
+---
 
-Bash
-pip install rpyc
-Execução
+### Instalação
+
+Para instalar o RPyC, execute o comando abaixo no terminal:
+
+    pip install rpyc
+
+### Execução
+
 O projeto possui dois arquivos principais:
+* `servidor.py` — executa o servidor RPC.
+* `cliente.py` — conecta ao servidor e permite realizar as operações.
 
-servidor.py — executa o servidor RPC.
+**1. Executar o servidor**
 
-cliente.py — conecta ao servidor e permite realizar as operações.
+Em um terminais execute:
 
-1. Executar o servidor
+    python servidor.py
 
-Abra um terminal na pasta da atividade:
+**2. Executar o cliente**
 
-Bash
-cd as_unicap-main/praticas/rpc_pratica
-Em seguida, execute:
+Em outro terminal execute:
 
-Bash
-python servidor.py
-2. Executar o cliente
+    python cliente.py
 
-Abra um segundo terminal no mesmo diretório e execute:
+O cliente se conectará ao servidor e exibirá um menu com as operações disponíveis.
 
-Bash
-python cliente.py
-O cliente se conectará ao servidor e exibirá um menu interativo com as operações disponíveis.
+---
 
-Novidades
-Método para ordenar um vetor de inteiros
+### Novidades
 
-Método para criar anagrama a partir de uma palavra
+* Método para ordenar um vetor de inteiros
+* Método para criar anagrama a partir de uma palavra
+* Tratamento de erro e verificação de conexão ativa com o servidor antes das chamadas remotas
